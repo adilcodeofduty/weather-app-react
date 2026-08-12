@@ -10,10 +10,6 @@ A clean and responsive weather application built with **React**, **Vite**, **Tai
 
 ![alt text](image-1.png)
 
-### Desktop View
-
-![Weather App Desktop]
-
 ## Features
 
 - Search weather by city name
