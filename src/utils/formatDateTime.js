@@ -15,11 +15,5 @@ export const formatDateTime = (date = new Date()) => {
     year: "numeric",
   }).format(date);
 
-  const time = new Intl.DateTimeFormat("en-US", {
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: true,
-  }).format(date);
-
-  return `${day}, ${dayNumber} ${month} ${year} • ${time}`;
+  return `${day}, ${dayNumber} ${month} ${year}`;
 };
