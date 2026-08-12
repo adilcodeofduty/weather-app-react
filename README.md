@@ -8,11 +8,11 @@ A clean and responsive weather application built with **React**, **Vite**, **Tai
 
 ## Screenshots
 
-![alt text](image.png)
+![alt text](image-1.png)
 
 ### Desktop View
 
-![Weather App Desktop](./public/screenshots/weather-desktop.png)
+![Weather App Desktop]
 
 ## Features
 
@@ -78,7 +78,7 @@ src
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/adilcodeofduty/weather-app-react
 ```
 
 ### 2. Navigate to the project
